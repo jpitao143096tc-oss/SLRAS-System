@@ -1,0 +1,11 @@
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Forms.SubjectForm.resources
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\monti\OneDrive\Documents\project\SubjectLoadingRoomAssignmentSystemm\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
